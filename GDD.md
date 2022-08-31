@@ -6,10 +6,9 @@
 
 
 **1.Project Overview**
-* 1.1 High Concept(Edited)
-* 1.2 Core Gameplay(Edited)
-* 1.3 Genre(Edited)
-* 1.4 Team Members
+* 1.1 Core Gameplay(Edited)
+* 1.2 Genre(Edited)
+* 1.3 Team Members
 
 **2.Game Overview**
 * 2.1 Overview
@@ -44,13 +43,11 @@
 ***
 
 ## Project Overview
-### 1.1 High Concept
-* If Enemies hit each other they become their main target
-### 1.2 Core Gameplay
+### 1.1 Core Gameplay
 * Doge
-### 1.3 Genre
+### 1.2 Genre
 * level-based /top-down/ story : brief BackStory
-### 1.4 Team Members /Jobs
+### 1.3 Team Members /Jobs
 * Yasin Shabani Varaki 
 * Elyas Tashakkori 
 * Fatemeh Zarebahri 
