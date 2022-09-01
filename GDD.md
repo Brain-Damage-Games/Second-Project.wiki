@@ -19,22 +19,13 @@
 
 **3.Gameplay**
 * 3.1 Combat: **On movement release if the enemy is in range auto aim and auto shoot**
-* 3.2 Movement: **Controlled by a joy stick that appears under player's finger when touched**
+* 3.2 Movement: **Controlled by a joystick that appears under the player's finger when touched**
 * 3.3 Currency: **Can be earned on the enemy's death and can be spent on upgrading towers**
-* 3.4 Upgrading: **1- After killing certain amount of enemies **
-
-**4.Menu Layout**
-* 4.1 Game Title
-* 4.2 Menu Screen
-* 4.3 Instruction
-* 4.4 Credits Screen
-* 4.5 GameOver Screen
-* 4.6 GameWining Screen
-* 4.7 HighScore Layout
-* 4.8 Level Selection Screen
+* 3.4 Upgrading: **1- After killing a certain amount of enemies their outpost will upgrade and stronger enemies will spawn from that outpost and the number of patrols increase / 2- Towers and walls can be upgraded when the player can affored them but they only upgrade one level. if the player upgrades all the buildings placed on his map he will enter a new age. now he can upgrade again and more buildings are added to the scene. In addition to new upgrades now an option will open for the player to buy patrols. When a new age comes the new patrols unlock**
+* 3.5 Death Penalty: **1-There will be a respawn timer on death 2- each time player dies he will lose some of his balance and a small part of the lost amount will drop where the player died**
+* 3.6 Game End: **When the player reaches max upgrade on the last age he needs to survive one last night to win the game.**
 
 **5.GameLayout**
-* 5.1 Camera Setup
-* 5.2 Game Controls
-* 5.3 GameMode(s)
-* 5.4 Session Time
+* 5.1 Camera Setup: **Isometric portrait frame**
+* 5.2 Game Controls: **Joystick / upgrade-buy Buttons**
+* 5.3 GameMode(s): **Survival**
