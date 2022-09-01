@@ -11,7 +11,7 @@
 * 1.3 Team Members: **YasinSH / ElyasTH / FatemehZB / AmirES / SaraGH / KimiyaPZ**
 
 **2.Game Overview**
-* 2.1 Overview: **Farm in Day by killing enemies next to their outpost -> upgrade towers to protect heart -> defend base and night when enemy waves come in.**
+* 2.1 Overview: **Farm in Day by killing enemies next to their outpost -> upgrade towers to protect heart -> defend the base at night when enemy waves come in.**
 
 **3.Gameplay**
 * 3.1 Combat: **On movement release if the enemy is in range auto aim and auto shoot**
