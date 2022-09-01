@@ -1,7 +1,7 @@
 # Second Project #1 GDD
 * > Version 1.0
-* > First Created aug 31 / 2022
-* > Last Edited aug 31 / 2022
+* > First Created sep 1 / 2022
+* > Last Edited sep 1 / 2022
 ***
 
 
